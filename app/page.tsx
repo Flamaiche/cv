@@ -1,19 +1,19 @@
 const formations = [
   {
-    periode: "2026 — en cours",
+    periode: "2026, en cours",
     titre: "BUT informatique, 3e année",
     lieu: "IUT de Lens",
     detail: null,
   },
   {
-    periode: "Avril 2026 — 8 semaines",
+    periode: "Avril 2026, 8 semaines",
     titre: "Stage : Avosdim Calculateur",
     lieu: "OpenItech, Cuincy (59553)",
     detail:
       "Création d'un site en PHP Laravel avec récupération et envoi vers une API, et visualisation des données.",
   },
   {
-    periode: "2021 — 2024",
+    periode: "2021 à 2024",
     titre: "Baccalauréat général, mention Bien",
     lieu: "Douai",
     detail: null,
@@ -78,10 +78,10 @@ export default function Page() {
         <header className="en-tete">
           <h1>Hugo Richard</h1>
           <p className="objectif">
-            Recherche de stage en développement informatique — 14 semaines à partir du 15 mars
+            Recherche de stage en développement informatique, 14 semaines à partir du 15 mars
           </p>
           <p className="infos">
-            20 ans · Permis B et voiture · Cuincy (59553)
+            20 ans, Permis B et voiture, Cuincy (59553)
           </p>
           <nav id="coordonnees" aria-label="Coordonnées">
             <ul className="contact">
@@ -111,7 +111,7 @@ export default function Page() {
                 <li key={titre}>
                   <p className="periode">{periode}</p>
                   <p className="titre">
-                    {titre} <span className="lieu">— {lieu}</span>
+                    {titre} <span className="lieu">, {lieu}</span>
                   </p>
                   {detail ? <p className="detail">{detail}</p> : null}
                 </li>
@@ -125,7 +125,7 @@ export default function Page() {
               {projets.map(({ periode, tech, titre, detail }) => (
                 <li key={titre}>
                   <p className="periode">
-                    {tech} · {periode}
+                    {tech}, {periode}
                   </p>
                   <p className="titre">{titre}</p>
                   <p className="detail">{detail}</p>
@@ -140,7 +140,7 @@ export default function Page() {
               {competences.map(({ categorie, valeurs }) => (
                 <div key={categorie}>
                   <dt>{categorie}</dt>
-                  <dd>{valeurs.join(" · ")}</dd>
+                  <dd>{valeurs.join(", ")}</dd>
                 </div>
               ))}
             </dl>
@@ -148,14 +148,14 @@ export default function Page() {
 
           <section aria-labelledby="langues-titre">
             <h2 id="langues-titre">Langues</h2>
-            <p>Français · Anglais technique</p>
+            <p>Français, Anglais technique</p>
           </section>
 
           <section aria-labelledby="interets-titre">
             <h2 id="interets-titre">Centres d&apos;intérêt</h2>
             <p>
-              Développement informatique · Rubik&apos;s Cube · Lecture de romans · Écriture ·
-              Badminton · Jeux vidéo · Billard
+              Développement informatique, Rubik&apos;s Cube, Lecture de romans, Écriture,
+              Badminton, Jeux vidéo, Billard
             </p>
           </section>
         </main>

@@ -8,11 +8,11 @@ const description =
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export const metadata: Metadata = {
-  title: "Hugo Richard — CV",
+  title: "Hugo Richard, CV",
   description,
   icons: { icon: `${basePath}/favicon.svg` },
   openGraph: {
-    title: "Hugo Richard — CV",
+    title: "Hugo Richard, CV",
     description,
     locale: "fr_FR",
     type: "profile",
